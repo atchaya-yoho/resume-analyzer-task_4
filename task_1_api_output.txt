@@ -1,0 +1,24 @@
+TASK_1 ANALYZER API LOG
+=====================
+
+POST/analyze -> 200 | Candidate: Praveena | Score: 75 | Tokens: 135 | Cost: $0.00027
+Response: {
+  "candidate_name": "Praveena",
+  "score": 75,
+  "matched_skills": [
+    "Python",
+    "Django",
+    "SQL"
+  ],
+  "missing_skills": [
+    "Git"
+  ],
+  "reasoning": "Missing required skill Git in the resume.",
+  "token_usage": {
+    "prompt_tokens": 95,
+    "completion_tokens": 40,
+    "total_tokens": 135
+  },
+  "estimated_cost_usd": 0.00027
+}
+

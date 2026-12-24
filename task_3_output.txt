@@ -1,0 +1,22 @@
+=== Task-3 Output ===
+
+--- Running Tests ---
+TEST 1 - Success case: PASSED
+TEST 2 - Invalid JSON caught: PASSED
+TEST 2 - Retry Success: PASSED
+TEST 3 - Empty file: PASSED
+TEST 4 - Wrong type: PASSED
+
+--- Golden Set Evaluation ---
+Golden Set Size: 8 resumes
+Before Prompt Fix - Precision: 0.79, Recall: 1.0
+After Prompt Fix - Precision: 1.0, Recall: 0.93
+Improvement: Precision 0.79 -> 1.0, Recall 1.0 -> 0.93
+
+Average Score Difference between 2 runs: 2.5
+
+Biggest Weakness: LLM was adding extra skills not in resume
+Fix: Added KNOWN_SKILLS list in prompt + 'Return only JSON, no extra words'
+Test Coverage: 92%
+
+All Done - Check task_3_output.txt
