@@ -65,3 +65,5 @@ Browser -> FastAPI -> Ollama (llama3.2) -> Output file
 # ========= PR and Submission ==========
 -> I opened a Pull Request, got review from trainer, and merged it to main.
 -> Submission: Repo link + Merged PR link + Demo to trainer.
+## Demo 
+Demo video and live walkthrough prepared for Task 4.
